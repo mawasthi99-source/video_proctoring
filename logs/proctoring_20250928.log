@@ -1,0 +1,570 @@
+2025-09-28 03:03:14,018 - setup_logging - INFO - Logging system initialized successfully
+2025-09-28 03:03:34,777 - app.api.routes.video_router - INFO - Starting video analysis for: video.mov (ID: 53309e94-8049-4577-a2ac-4dca9abae663)
+2025-09-28 03:03:34,783 - app.services.video_analyzer - INFO - Analyzing video: /Users/Apple/Desktop/payoda/video_proctoring/uploads/53309e94-8049-4577-a2ac-4dca9abae663.mov, Duration: 14.23s, FPS: 30.003000300030003
+2025-09-28 03:03:35,678 - app.services.video_analyzer - INFO - ✅ Established reference face encoding from 3 samples
+2025-09-28 03:03:39,202 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.37 at 8.50s
+2025-09-28 03:03:39,454 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.27 at 9.00s
+2025-09-28 03:03:40,188 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.62 at 10.50s
+2025-09-28 03:03:42,141 - app.services.video_analyzer - INFO - DETECTED ERROR: GAZE_OFF_CENTER_PROLONGED
+2025-09-28 03:03:42,141 - app.services.video_analyzer - INFO -   ⏱️  Duration: 4.00s (from 2.50s to 6.50s)
+2025-09-28 03:03:42,141 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:03:42,141 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:03:42,141 - app.services.video_analyzer - INFO - Error counted: GAZE_OFF_CENTER_PROLONGED from 2.50s to 6.50s (duration: 4.00s)
+2025-09-28 03:03:42,142 - app.services.video_analyzer - INFO - DETECTED ERROR: MOBILE_PHONE_DETECTED
+2025-09-28 03:03:42,142 - app.services.video_analyzer - INFO -   ⏱️  Duration: 2.00s (from 8.50s to 10.50s)
+2025-09-28 03:03:42,142 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:03:42,142 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:03:42,142 - app.services.video_analyzer - INFO - Error counted: MOBILE_PHONE_DETECTED from 8.50s to 10.50s (duration: 2.00s)
+2025-09-28 03:03:42,142 - app.services.video_analyzer - INFO - Error processing summary: 2 raw errors detected, 0 filtered out by thresholds, 2 final errors counted
+2025-09-28 03:03:42,142 - app.services.video_analyzer - INFO - Video analysis completed: 2 errors found after threshold filtering
+2025-09-28 03:03:42,142 - app.api.routes.video_router - INFO - Video analysis completed for video.mov. Duration: 14.23s, Errors found: 2
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO - Calculated genuinity score: 5.20 (penalty: 4.80)
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-28 03:03:42,142 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-28 03:03:42,146 - app.services.report_generator - INFO - Generated report: /Users/Apple/Desktop/payoda/video_proctoring/reports/video_analysis_20250928_030342.pdf
+2025-09-28 03:03:42,146 - app.api.routes.video_router - INFO - Video analysis completed successfully for video.mov. Genuinity score: 5.20
+2025-09-28 03:07:41,985 - app.api.routes.video_router - INFO - Starting video analysis for: video.mov (ID: 7bd42969-7ae9-495f-a128-52e60ec0c2fb)
+2025-09-28 03:07:41,990 - app.services.video_analyzer - INFO - Analyzing video: /Users/Apple/Desktop/payoda/video_proctoring/uploads/7bd42969-7ae9-495f-a128-52e60ec0c2fb.mov, Duration: 14.23s, FPS: 30.003000300030003
+2025-09-28 03:07:46,243 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.37 at 8.50s
+2025-09-28 03:07:46,492 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.27 at 9.00s
+2025-09-28 03:07:47,223 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.62 at 10.50s
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO - DETECTED ERROR: GAZE_OFF_CENTER_PROLONGED
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO -   ⏱️  Duration: 4.00s (from 2.50s to 6.50s)
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO - Error counted: GAZE_OFF_CENTER_PROLONGED from 2.50s to 6.50s (duration: 4.00s)
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO - DETECTED ERROR: MOBILE_PHONE_DETECTED
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO -   ⏱️  Duration: 2.00s (from 8.50s to 10.50s)
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO - Error counted: MOBILE_PHONE_DETECTED from 8.50s to 10.50s (duration: 2.00s)
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO - Error processing summary: 2 raw errors detected, 0 filtered out by thresholds, 2 final errors counted
+2025-09-28 03:07:49,188 - app.services.video_analyzer - INFO - Video analysis completed: 2 errors found after threshold filtering
+2025-09-28 03:07:49,188 - app.api.routes.video_router - INFO - Video analysis completed for video.mov. Duration: 14.23s, Errors found: 2
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO - Calculated genuinity score: 5.20 (penalty: 4.80)
+2025-09-28 03:07:49,188 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-28 03:07:49,189 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-28 03:07:49,192 - app.services.report_generator - INFO - Generated report: /Users/Apple/Desktop/payoda/video_proctoring/reports/video_analysis_20250928_030749.pdf
+2025-09-28 03:07:49,192 - app.api.routes.video_router - INFO - Video analysis completed successfully for video.mov. Genuinity score: 5.20
+2025-09-28 03:08:25,664 - setup_logging - INFO - Logging system initialized successfully
+2025-09-28 03:08:44,887 - app.api.routes.video_router - INFO - Starting video analysis for: video.mov (ID: 90592f85-35ac-4091-bf00-2ca0e5eb4b49)
+2025-09-28 03:08:44,893 - app.services.video_analyzer - INFO - Analyzing video: /Users/Apple/Desktop/payoda/video_proctoring/uploads/90592f85-35ac-4091-bf00-2ca0e5eb4b49.mov, Duration: 14.23s, FPS: 30.003000300030003
+2025-09-28 03:08:45,786 - app.services.video_analyzer - INFO - ✅ Established reference face encoding from 3 samples
+2025-09-28 03:08:49,322 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.37 at 8.50s
+2025-09-28 03:08:49,576 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.27 at 9.00s
+2025-09-28 03:08:50,306 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.62 at 10.50s
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO - DETECTED ERROR: GAZE_OFF_CENTER_PROLONGED
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO -   ⏱️  Duration: 4.00s (from 2.50s to 6.50s)
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO - Error counted: GAZE_OFF_CENTER_PROLONGED from 2.50s to 6.50s (duration: 4.00s)
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO - DETECTED ERROR: MOBILE_PHONE_DETECTED
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO -   ⏱️  Duration: 2.00s (from 8.50s to 10.50s)
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:08:52,277 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: MOBILE_PHONE_DETECTED duration 2.00s is below threshold 1.00s
+2025-09-28 03:08:52,277 - app.services.video_analyzer - INFO - Error processing summary: 2 raw errors detected, 1 filtered out by thresholds, 1 final errors counted
+2025-09-28 03:08:52,278 - app.services.video_analyzer - INFO - Video analysis completed: 1 errors found after threshold filtering
+2025-09-28 03:08:52,278 - app.api.routes.video_router - INFO - Video analysis completed for video.mov. Duration: 14.23s, Errors found: 1
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO - Total penalty: 4.60, Processed errors: 1, Average penalty: 4.60
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO - Calculated genuinity score: 5.40 (penalty: 4.60)
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:08:52,278 - app.services.penalty_calculator - INFO - Total penalty: 4.60, Processed errors: 1, Average penalty: 4.60
+2025-09-28 03:08:52,281 - app.services.report_generator - INFO - Generated report: /Users/Apple/Desktop/payoda/video_proctoring/reports/video_analysis_20250928_030852.pdf
+2025-09-28 03:08:52,281 - app.api.routes.video_router - INFO - Video analysis completed successfully for video.mov. Genuinity score: 5.40
+2025-09-28 03:10:12,265 - app.api.routes.video_router - INFO - Starting video analysis for: video.mov (ID: 33dcd284-c988-40a4-b99b-2f36e83a397b)
+2025-09-28 03:10:12,271 - app.services.video_analyzer - INFO - Analyzing video: /Users/Apple/Desktop/payoda/video_proctoring/uploads/33dcd284-c988-40a4-b99b-2f36e83a397b.mov, Duration: 14.23s, FPS: 30.003000300030003
+2025-09-28 03:10:16,565 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.37 at 8.50s
+2025-09-28 03:10:16,815 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.27 at 9.00s
+2025-09-28 03:10:17,550 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.62 at 10.50s
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO - DETECTED ERROR: GAZE_OFF_CENTER_PROLONGED
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO -   ⏱️  Duration: 4.00s (from 2.50s to 6.50s)
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO - Error counted: GAZE_OFF_CENTER_PROLONGED from 2.50s to 6.50s (duration: 4.00s)
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO - DETECTED ERROR: MOBILE_PHONE_DETECTED
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO -   ⏱️  Duration: 2.00s (from 8.50s to 10.50s)
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:10:19,527 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: MOBILE_PHONE_DETECTED duration 2.00s is below threshold 1.00s
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO - Error processing summary: 2 raw errors detected, 1 filtered out by thresholds, 1 final errors counted
+2025-09-28 03:10:19,527 - app.services.video_analyzer - INFO - Video analysis completed: 1 errors found after threshold filtering
+2025-09-28 03:10:19,527 - app.api.routes.video_router - INFO - Video analysis completed for video.mov. Duration: 14.23s, Errors found: 1
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO - Total penalty: 4.60, Processed errors: 1, Average penalty: 4.60
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO - Calculated genuinity score: 5.40 (penalty: 4.60)
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:10:19,528 - app.services.penalty_calculator - INFO - Total penalty: 4.60, Processed errors: 1, Average penalty: 4.60
+2025-09-28 03:10:19,531 - app.services.report_generator - INFO - Generated report: /Users/Apple/Desktop/payoda/video_proctoring/reports/video_analysis_20250928_031019.pdf
+2025-09-28 03:10:19,531 - app.api.routes.video_router - INFO - Video analysis completed successfully for video.mov. Genuinity score: 5.40
+2025-09-28 03:10:59,237 - setup_logging - INFO - Logging system initialized successfully
+2025-09-28 03:11:07,744 - app.api.routes.video_router - INFO - Starting video analysis for: video.mov (ID: 16ff1fde-6b86-477c-bf58-0fb10011c205)
+2025-09-28 03:11:07,750 - app.services.video_analyzer - INFO - Analyzing video: /Users/Apple/Desktop/payoda/video_proctoring/uploads/16ff1fde-6b86-477c-bf58-0fb10011c205.mov, Duration: 14.23s, FPS: 30.003000300030003
+2025-09-28 03:11:08,654 - app.services.video_analyzer - INFO - ✅ Established reference face encoding from 3 samples
+2025-09-28 03:11:12,179 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.37 at 8.50s
+2025-09-28 03:11:12,429 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.27 at 9.00s
+2025-09-28 03:11:13,163 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.62 at 10.50s
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO - DETECTED ERROR: GAZE_OFF_CENTER_PROLONGED
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO -   ⏱️  Duration: 4.00s (from 2.50s to 6.50s)
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO - Error counted: GAZE_OFF_CENTER_PROLONGED from 2.50s to 6.50s (duration: 4.00s)
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO - DETECTED ERROR: MOBILE_PHONE_DETECTED
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO -   ⏱️  Duration: 2.00s (from 8.50s to 10.50s)
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO - Error counted: MOBILE_PHONE_DETECTED from 8.50s to 10.50s (duration: 2.00s)
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO - Error processing summary: 2 raw errors detected, 0 filtered out by thresholds, 2 final errors counted
+2025-09-28 03:11:15,135 - app.services.video_analyzer - INFO - Video analysis completed: 2 errors found after threshold filtering
+2025-09-28 03:11:15,135 - app.api.routes.video_router - INFO - Video analysis completed for video.mov. Duration: 14.23s, Errors found: 2
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-28 03:11:15,135 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO - Calculated genuinity score: 5.20 (penalty: 4.80)
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-28 03:11:15,136 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-28 03:11:15,139 - app.services.report_generator - INFO - Generated report: /Users/Apple/Desktop/payoda/video_proctoring/reports/video_analysis_20250928_031115.pdf
+2025-09-28 03:11:15,139 - app.api.routes.video_router - INFO - Video analysis completed successfully for video.mov. Genuinity score: 5.20
+2025-09-28 03:17:39,101 - setup_logging - INFO - Logging system initialized successfully
+2025-09-28 03:23:26,978 - setup_logging - INFO - Logging system initialized successfully
+2025-09-28 03:24:20,638 - setup_logging - INFO - Logging system initialized successfully
+2025-09-28 03:42:57,112 - setup_logging - INFO - Logging system initialized successfully
+2025-09-28 03:43:05,264 - app.api.routes.video_router - INFO - Starting video analysis for: video.mov (ID: 8d2382c2-7057-42f6-84cd-dcca75dfb217)
+2025-09-28 03:43:05,269 - app.services.video_analyzer - INFO - Analyzing video: /Users/Apple/Desktop/payoda/video_proctoring/uploads/8d2382c2-7057-42f6-84cd-dcca75dfb217.mov, Duration: 14.23s, FPS: 30.003000300030003
+2025-09-28 03:43:26,877 - app.services.video_analyzer - INFO - Audio analysis completed: 2 noise periods, 3 audio mismatches
+2025-09-28 03:43:27,851 - app.services.video_analyzer - INFO - ✅ Established reference face encoding from 3 samples
+2025-09-28 03:43:31,945 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.37 at 8.50s
+2025-09-28 03:43:32,255 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.27 at 9.00s
+2025-09-28 03:43:33,115 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.62 at 10.50s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO - DETECTED ERROR: LOOKING_AWAY
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 2.50s to 3.00s)
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,431 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: LOOKING_AWAY duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO - DETECTED ERROR: LOOKING_AWAY
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 3.50s to 4.00s)
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,431 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: LOOKING_AWAY duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO - DETECTED ERROR: LOOKING_AWAY
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 5.50s to 6.00s)
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,431 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: LOOKING_AWAY duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO - DETECTED ERROR: LOOKING_AWAY
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 6.50s to 7.00s)
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,431 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: LOOKING_AWAY duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO - DETECTED ERROR: SUSPICIOUS_MOVEMENT
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 3.50s to 4.00s)
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,431 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: SUSPICIOUS_MOVEMENT duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO - DETECTED ERROR: UNUSUAL_LIGHTING
+2025-09-28 03:43:35,431 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 2.50s to 3.00s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: UNUSUAL_LIGHTING duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 0.00s to 0.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 1.00s to 1.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 2.00s to 2.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 3.00s to 3.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 4.00s to 4.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 5.00s to 5.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 6.00s to 6.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 7.00s to 7.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 8.00s to 8.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,432 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 9.00s to 9.50s)
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,432 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 10.00s to 10.50s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 11.00s to 11.50s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 12.00s to 12.50s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 13.00s to 13.50s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.00s (from 14.00s to 14.00s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.00s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: BACKGROUND_NOISE
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 4.00s to 4.50s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: BACKGROUND_NOISE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: BACKGROUND_NOISE
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 12.50s to 13.00s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: BACKGROUND_NOISE duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: AUDIO_MISMATCH
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 10.00s to 10.50s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: AUDIO_MISMATCH duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: AUDIO_MISMATCH
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 11.00s to 11.50s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-28 03:43:35,433 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: AUDIO_MISMATCH duration 0.50s is below threshold 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - DETECTED ERROR: GAZE_OFF_CENTER_PROLONGED
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ⏱️  Duration: 4.00s (from 2.50s to 6.50s)
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:43:35,433 - app.services.video_analyzer - INFO - Error counted: GAZE_OFF_CENTER_PROLONGED from 2.50s to 6.50s (duration: 4.00s)
+2025-09-28 03:43:35,434 - app.services.video_analyzer - INFO - DETECTED ERROR: MOBILE_PHONE_DETECTED
+2025-09-28 03:43:35,434 - app.services.video_analyzer - INFO -   ⏱️  Duration: 2.00s (from 8.50s to 10.50s)
+2025-09-28 03:43:35,434 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-28 03:43:35,434 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-28 03:43:35,434 - app.services.video_analyzer - INFO - Error counted: MOBILE_PHONE_DETECTED from 8.50s to 10.50s (duration: 2.00s)
+2025-09-28 03:43:35,434 - app.services.video_analyzer - INFO - Error processing summary: 27 raw errors detected, 25 filtered out by thresholds, 2 final errors counted
+2025-09-28 03:43:35,434 - app.services.video_analyzer - INFO - Video analysis completed: 2 errors found after threshold filtering
+2025-09-28 03:43:35,434 - app.api.routes.video_router - INFO - Video analysis completed for video.mov. Duration: 14.23s, Errors found: 2
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO - Calculated genuinity score: 5.20 (penalty: 4.80)
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-28 03:43:35,434 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-28 03:43:35,438 - app.services.report_generator - INFO - Generated report: /Users/Apple/Desktop/payoda/video_proctoring/reports/video_analysis_20250928_034335.pdf
+2025-09-28 03:43:35,439 - app.api.routes.video_router - INFO - Video analysis completed successfully for video.mov. Genuinity score: 5.20
+2025-09-28 03:48:35,427 - app.api.routes.video_router - INFO - Cleaned up video file: /Users/Apple/Desktop/payoda/video_proctoring/uploads/8d2382c2-7057-42f6-84cd-dcca75dfb217.mov
+2025-09-29 10:59:26,818 - app.api.routes.video_router - INFO - Starting video analysis for: video.mov (ID: e76d3cf9-60a6-493b-aeee-1f9783985e89)
+2025-09-29 10:59:26,823 - app.services.video_analyzer - INFO - Analyzing video: /Users/Apple/Desktop/payoda/video_proctoring/uploads/e76d3cf9-60a6-493b-aeee-1f9783985e89.mov, Duration: 14.23s, FPS: 30.003000300030003
+2025-09-29 10:59:26,855 - app.services.video_analyzer - INFO - Audio analysis completed: 2 noise periods, 3 audio mismatches
+2025-09-29 10:59:31,897 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.37 at 8.50s
+2025-09-29 10:59:32,214 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.27 at 9.00s
+2025-09-29 10:59:33,093 - app.services.video_analyzer - INFO - 📱 MOBILE PHONE DETECTED! class_id=67, confidence=0.62 at 10.50s
+2025-09-29 10:59:35,471 - app.services.video_analyzer - INFO - DETECTED ERROR: LOOKING_AWAY
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 2.50s to 3.00s)
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,472 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: LOOKING_AWAY duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO - DETECTED ERROR: LOOKING_AWAY
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 3.50s to 4.00s)
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,472 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: LOOKING_AWAY duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO - DETECTED ERROR: LOOKING_AWAY
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 5.50s to 6.00s)
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,472 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: LOOKING_AWAY duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO - DETECTED ERROR: LOOKING_AWAY
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 6.50s to 7.00s)
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,472 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: LOOKING_AWAY duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO - DETECTED ERROR: SUSPICIOUS_MOVEMENT
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 3.50s to 4.00s)
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,472 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: SUSPICIOUS_MOVEMENT duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO - DETECTED ERROR: UNUSUAL_LIGHTING
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 2.50s to 3.00s)
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,472 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: UNUSUAL_LIGHTING duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 0.00s to 0.50s)
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,472 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 1.00s to 1.50s)
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,472 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,472 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 2.00s to 2.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 3.00s to 3.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 4.00s to 4.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 5.00s to 5.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 6.00s to 6.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 7.00s to 7.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 8.00s to 8.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 9.00s to 9.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 10.00s to 10.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 11.00s to 11.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,473 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 12.00s to 12.50s)
+2025-09-29 10:59:35,473 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,474 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 13.00s to 13.50s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,474 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - DETECTED ERROR: HANDS_NOT_VISIBLE
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.00s (from 14.00s to 14.00s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,474 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: HANDS_NOT_VISIBLE duration 0.00s is below threshold 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - DETECTED ERROR: BACKGROUND_NOISE
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 4.00s to 4.50s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,474 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: BACKGROUND_NOISE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - DETECTED ERROR: BACKGROUND_NOISE
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 12.50s to 13.00s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,474 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: BACKGROUND_NOISE duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - DETECTED ERROR: AUDIO_MISMATCH
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 10.00s to 10.50s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,474 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: AUDIO_MISMATCH duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - DETECTED ERROR: AUDIO_MISMATCH
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ⏱️  Duration: 0.50s (from 11.00s to 11.50s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ✅ Will count: False
+2025-09-29 10:59:35,474 - app.services.video_analyzer - WARNING - ❌ ERROR FILTERED: AUDIO_MISMATCH duration 0.50s is below threshold 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - DETECTED ERROR: GAZE_OFF_CENTER_PROLONGED
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ⏱️  Duration: 4.00s (from 2.50s to 6.50s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - Error counted: GAZE_OFF_CENTER_PROLONGED from 2.50s to 6.50s (duration: 4.00s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - DETECTED ERROR: MOBILE_PHONE_DETECTED
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ⏱️  Duration: 2.00s (from 8.50s to 10.50s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   🚧 Threshold: 1.00s
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO -   ✅ Will count: True
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - Error counted: MOBILE_PHONE_DETECTED from 8.50s to 10.50s (duration: 2.00s)
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - Error processing summary: 27 raw errors detected, 25 filtered out by thresholds, 2 final errors counted
+2025-09-29 10:59:35,474 - app.services.video_analyzer - INFO - Video analysis completed: 2 errors found after threshold filtering
+2025-09-29 10:59:35,474 - app.api.routes.video_router - INFO - Video analysis completed for video.mov. Duration: 14.23s, Errors found: 2
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO - Calculated genuinity score: 5.20 (penalty: 4.80)
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO - Penalty calculation for GAZE_OFF_CENTER_PROLONGED:
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.2 = 1.20
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Total time: 4.00s × 0.25 = 1.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Max time: 4.00s × 0.6 = 2.40
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Error penalty: 4.60
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO - Penalty calculation for MOBILE_PHONE_DETECTED:
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Threshold: 1.00s (errors below this were filtered)
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Count: 1 × 1.0 = 1.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Total time: 2.00s × 1.0 = 2.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Max time: 2.00s × 1.0 = 2.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO -   - Error penalty: 5.00
+2025-09-29 10:59:35,475 - app.services.penalty_calculator - INFO - Total penalty: 9.60, Processed errors: 2, Average penalty: 4.80
+2025-09-29 10:59:35,478 - app.services.report_generator - INFO - Generated report: /Users/Apple/Desktop/payoda/video_proctoring/reports/video_analysis_20250929_105935.pdf
+2025-09-29 10:59:35,479 - app.api.routes.video_router - INFO - Video analysis completed successfully for video.mov. Genuinity score: 5.20
+2025-09-29 11:04:35,503 - app.api.routes.video_router - INFO - Cleaned up video file: /Users/Apple/Desktop/payoda/video_proctoring/uploads/e76d3cf9-60a6-493b-aeee-1f9783985e89.mov

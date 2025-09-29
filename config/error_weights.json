@@ -1,0 +1,77 @@
+{
+  "NO_PERSON_DETECTED": {
+    "cw": 3.0,
+    "tw": 0.8,
+    "mw": 1.5
+  },
+  "MULTIPLE_PERSONS": {
+    "cw": 2.5,
+    "tw": 0.6,
+    "mw": 1.2
+  },
+  "MOBILE_PHONE_DETECTED": {
+    "cw": 1.0,
+    "tw": 1.0,
+    "mw": 1.0
+  },
+  "EYES_CLOSED_PROLONGED": {
+    "cw": 1.5,
+    "tw": 0.3,
+    "mw": 0.8
+  },
+  "GAZE_OFF_CENTER_PROLONGED": {
+    "cw": 1.2,
+    "tw": 0.25,
+    "mw": 0.6
+  },
+  "LOOKING_AWAY": {
+    "cw": 1.0,
+    "tw": 0.2,
+    "mw": 0.5
+  },
+  "SUSPICIOUS_MOVEMENT": {
+    "cw": 2.0,
+    "tw": 0.4,
+    "mw": 1.0
+  },
+  "AUDIO_MISMATCH": {
+    "cw": 2.8,
+    "tw": 0.7,
+    "mw": 1.4
+  },
+  "LIP_SYNC_MISMATCH": {
+    "cw": 4.5,
+    "tw": 1.5,
+    "mw": 2.5
+  },
+  "PERSON_SWITCH": {
+    "cw": 8.0,
+    "tw": 3.0,
+    "mw": 5.0
+  },
+  "FACE_NOT_VISIBLE": {
+    "cw": 2.2,
+    "tw": 0.5,
+    "mw": 1.1
+  },
+  "BACKGROUND_NOISE": {
+    "cw": 0.5,
+    "tw": 0.05,
+    "mw": 0.2
+  },
+  "HANDS_NOT_VISIBLE": {
+    "cw": 0.8,
+    "tw": 0.1,
+    "mw": 0.4
+  },
+  "UNUSUAL_LIGHTING": {
+    "cw": 0.6,
+    "tw": 0.08,
+    "mw": 0.3
+  },
+  "WRITING_DETECTED": {
+    "cw": 3.5,
+    "tw": 0.9,
+    "mw": 1.8
+  }
+}
